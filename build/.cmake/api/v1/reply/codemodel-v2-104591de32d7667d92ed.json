@@ -1,0 +1,114 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21.1"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "official-cpp-sdk",
+					"jsonFile" : "directory-official-cpp-sdk-Debug-f424a917369caac58aee.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "official-cpp-sdk",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "onvif"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "onvif_official_core",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "onvif_core_demo::@fc9613db9367734a5bca",
+					"jsonFile" : "target-onvif_core_demo-Debug-6d71e2afc5fca7f2c000.json",
+					"name" : "onvif_core_demo",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "onvif_discovery_demo::@fc9613db9367734a5bca",
+					"jsonFile" : "target-onvif_discovery_demo-Debug-1bdf9f1e1d91281dc6c0.json",
+					"name" : "onvif_discovery_demo",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "onvif_official_core::@fc9613db9367734a5bca",
+					"jsonFile" : "target-onvif_official_core-Debug-d3a465c37ffe3af70b42.json",
+					"name" : "onvif_official_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "onvif_ws_discovery_support::@fc9613db9367734a5bca",
+					"jsonFile" : "target-onvif_ws_discovery_support-Debug-4421a091396c8bd1b30c.json",
+					"name" : "onvif_ws_discovery_support",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wxx/VSCodeProject/onvif/build",
+		"source" : "/home/wxx/VSCodeProject/onvif"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

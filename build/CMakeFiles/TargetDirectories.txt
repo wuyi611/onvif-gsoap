@@ -1,0 +1,8 @@
+/home/wxx/VSCodeProject/onvif/build/CMakeFiles/edit_cache.dir
+/home/wxx/VSCodeProject/onvif/build/CMakeFiles/rebuild_cache.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/onvif_official_core.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/onvif_core_demo.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/onvif_discovery_demo.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/edit_cache.dir
+/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/onvif_discovery_demo.dir/demo/onvif_discovery_demo.cpp.o -o onvif_discovery_demo  libonvif_ws_discovery_support.a 

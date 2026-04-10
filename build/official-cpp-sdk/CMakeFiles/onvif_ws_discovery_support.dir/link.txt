@@ -1,0 +1,2 @@
+/usr/bin/ar qc libonvif_ws_discovery_support.a "CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapC.cpp.o" "CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapwsddProxy.cpp.o" CMakeFiles/onvif_ws_discovery_support.dir/discovery_namespaces.cpp.o "CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/stdsoap2.cpp.o" "CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/plugin/wsaapi.c.o"
+/usr/bin/ranlib libonvif_ws_discovery_support.a

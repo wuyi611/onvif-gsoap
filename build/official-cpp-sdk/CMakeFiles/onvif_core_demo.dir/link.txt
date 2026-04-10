@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/onvif_core_demo.dir/demo/onvif_core_demo.cpp.o -o onvif_core_demo  libonvif_official_core.a 

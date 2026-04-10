@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapC.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapC.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapC.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapC.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapDeviceBindingProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapDeviceBindingProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapDeviceBindingProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapDeviceBindingProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapMediaBindingProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapMediaBindingProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapMediaBindingProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapMediaBindingProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapMedia2BindingProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapMedia2BindingProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapMedia2BindingProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapMedia2BindingProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapImagingBindingProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapImagingBindingProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapImagingBindingProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapImagingBindingProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/generated/soapPTZBindingProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapPTZBindingProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated/soapPTZBindingProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/generated/soapPTZBindingProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/namespaces.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/namespaces.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/namespaces.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/namespaces.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/stdsoap2.cpp.o -c /home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/stdsoap2.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/stdsoap2.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/stdsoap2.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/dom.cpp.o -c /home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/dom.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/dom.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/dom.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/custom/duration.c.o -c /home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/custom/duration.c",
+  "file": "/home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/custom/duration.c",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_official_core.dir/__/gsoap-src/gsoap/custom/duration.c.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/custom -g -std=gnu++11 -fPIE -o CMakeFiles/onvif_core_demo.dir/demo/onvif_core_demo.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/demo/onvif_core_demo.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/demo/onvif_core_demo.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_core_demo.dir/demo/onvif_core_demo.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapC.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated/soapC.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated/soapC.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapC.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapwsddProxy.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated/soapwsddProxy.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated/soapwsddProxy.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir/discovery-generated/soapwsddProxy.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_ws_discovery_support.dir/discovery_namespaces.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery_namespaces.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery_namespaces.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir/discovery_namespaces.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/stdsoap2.cpp.o -c /home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/stdsoap2.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/stdsoap2.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/stdsoap2.cpp.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIC -Wno-vla -o CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/plugin/wsaapi.c.o -c /home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/plugin/wsaapi.c",
+  "file": "/home/wxx/VSCodeProject/onvif/gsoap-src/gsoap/plugin/wsaapi.c",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_ws_discovery_support.dir/__/gsoap-src/gsoap/plugin/wsaapi.c.o"
+},
+{
+  "directory": "/home/wxx/VSCodeProject/onvif/build/official-cpp-sdk",
+  "command": "/usr/bin/g++  -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin -I/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import -g -std=gnu++11 -fPIE -o CMakeFiles/onvif_discovery_demo.dir/demo/onvif_discovery_demo.cpp.o -c /home/wxx/VSCodeProject/onvif/official-cpp-sdk/demo/onvif_discovery_demo.cpp",
+  "file": "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/demo/onvif_discovery_demo.cpp",
+  "output": "official-cpp-sdk/CMakeFiles/onvif_discovery_demo.dir/demo/onvif_discovery_demo.cpp.o"
+}
+]

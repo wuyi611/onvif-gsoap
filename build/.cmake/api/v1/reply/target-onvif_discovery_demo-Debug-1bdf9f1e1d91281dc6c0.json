@@ -1,0 +1,137 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "official-cpp-sdk/onvif_discovery_demo"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"official-cpp-sdk/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 82,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 86,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=gnu++11 -fPIE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/discovery-generated"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/plugin"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/wxx/VSCodeProject/onvif/official-cpp-sdk/../gsoap-src/gsoap/import"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "onvif_ws_discovery_support::@fc9613db9367734a5bca"
+		}
+	],
+	"id" : "onvif_discovery_demo::@fc9613db9367734a5bca",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "libonvif_ws_discovery_support.a",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "onvif_discovery_demo",
+	"nameOnDisk" : "onvif_discovery_demo",
+	"paths" : 
+	{
+		"build" : "official-cpp-sdk",
+		"source" : "official-cpp-sdk"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "official-cpp-sdk/demo/onvif_discovery_demo.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}
